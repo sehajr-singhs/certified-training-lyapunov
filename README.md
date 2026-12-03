@@ -54,13 +54,16 @@ any of these, we only read them.
 
 ## The result, in two numbers
 
+Throughout, rho is the **side length** of the certified square on the slice,
+`[x* + 0.05, x* + 0.05 + rho]^2` (see `src/certified_train.py`), not a radius.
+
 Reproducing her Algorithm 1 gives 99.98% of sampled states satisfying the
 decrease condition, in line with her ~99.9%. On that same network a verifier
 finds genuine counterexamples to both Lyapunov conditions that 200,000 random
 samples miss entirely, and counterexample-guided retraining then certifies the
 gen-5 slice (her Fig. 2 geometry, a 2-D projection with the other buses fixed at
-equilibrium, not the full state) for (4a) out to rho = 2.5, for (4b) out to a
-sublevel radius rho = 2.0 (seed 0; 1.8 +/- 0.24 across five seeds, 2.0 on three
+equilibrium, not the full state) for (4a) out to rho = 2.5, for (4b) out to
+rho = 2.0 (seed 0; 1.8 +/- 0.24 across five seeds, 2.0 on three
 and 1.5 on two), and for
 Proposition 2 an exponential rate beta up to 3.97, each audited by an independent
 attack and cross-checked against a second, JacobianOP-based verifier with zero

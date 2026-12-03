@@ -86,7 +86,7 @@
 <div class="kpis">
   <div class="kpi">
     <div class="big">2.5</div>
-    <div class="lab">Certified radius &rho;</div>
+    <div class="lab">Certified side length &rho;</div>
     <div class="sub"><span class="up">&#9650;</span> on all five seeds, vs CEGIS 1.8 avg (1.5&ndash;2.0)</div>
   </div>
   <div class="kpi">
@@ -112,7 +112,7 @@
 </div>
 
 <h2>A larger certified region, same network</h2>
-<p class="note center">Certified radius &rho; for the Lie-derivative condition (4b) on the gen-5 slice, per seed. Both bars come from the identical <code>certify_box</code> branch-and-bound, at &epsilon;&nbsp;=&nbsp;0, audited by an independent projected-gradient attack. Higher is a larger certified region.</p>
+<p class="note center">Certified side length &rho; for the Lie-derivative condition (4b) on the gen-5 slice, per seed. Both bars come from the identical <code>certify_box</code> branch-and-bound, at &epsilon;&nbsp;=&nbsp;0, audited by an independent projected-gradient attack. Higher is a larger certified region.</p>
 
 <div class="chartwrap">
   <div class="legend">
@@ -121,9 +121,9 @@
   </div>
   <div class="chartscroll">
     <svg id="chart" viewBox="0 0 720 384" role="img"
-      aria-label="Grouped bar chart of certified radius rho per seed. Certified training reaches 2.5 on all five seeds; CEGIS reaches 2.0 on seeds 0, 1, and 4 and 1.5 on seeds 2 and 3."></svg>
+      aria-label="Grouped bar chart of certified side length rho per seed. Certified training reaches 2.5 on all five seeds; CEGIS reaches 2.0 on seeds 0, 1, and 4 and 1.5 on seeds 2 and 3."></svg>
   </div>
-  <p class="note center" style="margin-top:2px">Dashed lines mark the &rho;&nbsp;=&nbsp;2.5 grid ceiling (the trained box side, which certified training reaches on every seed) and the CEGIS five-seed mean of 1.8. Because 2.5 is the ceiling, the true certified radius may be larger; per seed the certified box area (&rho;&sup2;) is 1.6&times; to 2.8&times; that of CEGIS.</p>
+  <p class="note center" style="margin-top:2px">Dashed lines mark the &rho;&nbsp;=&nbsp;2.5 grid ceiling (the trained box side, which certified training reaches on every seed) and the CEGIS five-seed mean of 1.8. Because 2.5 is the ceiling, the true certified side length may be larger; per seed the certified box area (&rho;&sup2;) is 1.6&times; to 2.8&times; that of CEGIS.</p>
 </div>
 
 <details>
